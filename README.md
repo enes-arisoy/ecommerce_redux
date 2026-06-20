@@ -100,7 +100,7 @@ src/
 
 ## 👤 Author
 
-- GitHub: [@enes-arisoy](https://github.com/enes-arisoy)
+- GitHub: https://tinyurl.com/4fcmwm5u
 
 ## 📄 License
 
